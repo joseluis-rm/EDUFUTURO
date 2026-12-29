@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>EDUFUTURO | Tecnología educativa e inteligencia artificial</title>
+<meta name="description" content="EDUFUTURO: portal académico sobre tecnología educativa, inteligencia artificial, herramientas digitales, recursos e innovación pedagógica.">
+<meta name="keywords" content="EDUFUTURO, tecnología educativa, inteligencia artificial, TIC, innovación pedagógica, Educación Primaria">
+<meta name="author" content="José Luis Rojas Mamani">
+<meta property="og:title" content="EDUFUTURO"><meta property="og:description" content="La educación evoluciona, la tecnología transforma.">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--n:#142B4A;--a:#3978C8;--t:#38B8B0;--d:#F1B84B;--f:#F3F6FA;--g:#354052}
+*{box-sizing:border-box}body{margin:0;background:var(--f);color:var(--g);font:16px/1.65 Inter,sans-serif}
+h1,h2,h3{font-family:Poppins,sans-serif;color:var(--n);line-height:1.25}
+header{position:sticky;top:0;z-index:5;background:var(--n);padding:10px 4%;display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.logo{color:#fff;font:700 1.4rem Poppins;margin-right:auto;text-decoration:none}.logo b{color:var(--d)}
+nav{display:flex;flex-wrap:wrap;gap:2px;width:100%}nav a{color:#fff;text-decoration:none;padding:6px 10px;border-radius:6px;font-size:.9rem}nav a[aria-current]{background:var(--a)}
+input,select{padding:9px 12px;border:1px solid #bcc8d8;border-radius:8px;font:inherit;max-width:100%}
+main{max-width:1120px;margin:auto;padding:20px;min-height:70vh}section.p{display:none}section.p.on{display:block}
+a{color:#245c9f}.btn{background:#2f68b0;color:#fff;border:0;border-radius:8px;padding:10px 18px;font:600 .95rem Inter;cursor:pointer;text-decoration:none;display:inline-block;margin:4px}
+.alt{background:var(--t);color:var(--n)}
+.grid{display:grid;gap:18px;grid-template-columns:repeat(auto-fill,minmax(250px,1fr))}
+.c{background:#fff;border-radius:12px;padding:18px;border-top:4px solid var(--t);overflow-wrap:anywhere}.c h3{margin:6px 0}
+.hero{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:24px;align-items:center;background:var(--n);color:#dce7f5;padding:36px;border-radius:16px}.hero h1{color:#fff;font-size:clamp(1.8rem,4vw,3rem);margin:0}.hero svg{width:100%}
+img.l{width:40px;height:40px}dialog{border:0;border-radius:14px;max-width:600px;width:92%;padding:24px}dialog::backdrop{background:#142b4acc}
+iframe{width:100%;aspect-ratio:16/9;border:0;border-radius:10px}li{margin-bottom:4px}
+progress{width:100%;accent-color:var(--t)}.op{display:block;width:100%;text-align:left;margin:6px 0;padding:11px;border:2px solid #cfd9e8;border-radius:8px;background:#fff;font:inherit;cursor:pointer}.ok{border-color:#178a55;background:#e4f7ee}.no{border-color:#b83b3b;background:#fdeaea}
+#rul{width:170px;height:170px;border-radius:50%;margin:12px auto;background:conic-gradient(#3978C8 0 60deg,#38B8B0 0 120deg,#F1B84B 0 180deg,#142B4A 0 240deg,#38B8B0 0 300deg,#F1B84B 0);transition:transform 2.5s ease-out}
+footer{background:var(--n);color:#dce7f5;text-align:center;padding:28px}footer a{color:#fff;margin:0 6px}
+:focus-visible{outline:3px solid var(--d)}@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style></head><body>
+<header><a class="logo" href="#inicio">EDU<b>FUTURO</b></a><input id="q" type="search" placeholder="Buscar en el sitio" aria-label="Buscar en el sitio"><nav id="nav" aria-label="Principal"></nav></header>
+<main>
+<div id="res" class="c" hidden></div>
+
+<section class="p" id="inicio">
+<div class="hero"><div><h1>El futuro de la educación comienza con la innovación</h1><p><b>La educación evoluciona, la tecnología transforma.</b></p>
+<a class="btn alt" href="#tecnologia">Explorar tecnologías educativas</a><a class="btn" href="#recursos">Descubrir recursos digitales</a></div>
+<svg viewBox="0 0 300 220" role="img" aria-label="Ilustración: un libro abierto conectado a una red de inteligencia artificial"><g stroke="#38B8B0" stroke-width="3" fill="none"><path d="M150 150L70 60M150 150V35M150 150L235 65M70 60L150 35L235 65"/></g><g fill="#F1B84B"><circle cx="70" cy="60" r="14"/><circle cx="150" cy="35" r="18"/><circle cx="235" cy="65" r="14"/></g><path d="M150 150Q100 120 40 140v60q60-20 110 10q50-30 110-10v-60q-60-20-110 10z" fill="#fff" stroke="#3978C8" stroke-width="5"/><path d="M150 150v60" stroke="#3978C8" stroke-width="4"/></svg></div>
+<p>Bienvenidos a EDUFUTURO, un espacio académico creado para descubrir cómo la tecnología está transformando la educación. Aquí encontrarás información sobre inteligencia artificial, programas informáticos, herramientas digitales, recursos educativos e innovación pedagógica. Nuestro propósito es acercar los avances tecnológicos al ámbito educativo y mostrar sus posibilidades para enriquecer la enseñanza y generar nuevas experiencias de aprendizaje.</p>
+<h2>Explora el portal</h2><div class="grid" id="cats"></div>
+<h2>Tecnologías destacadas</h2><div class="grid"><div class="c"><h3>🤖 IA generativa</h3>Apoya la creación de textos e imágenes, con revisión docente.</div><div class="c"><h3>🥽 Realidad aumentada</h3>Superpone modelos digitales al entorno real.</div><div class="c"><h3>⚙️ Robótica educativa</h3>Une programación, construcción y resolución de problemas.</div></div>
+<h2>Beneficios</h2><p>Amplía el acceso a información, diversifica las estrategias, facilita la retroalimentación y favorece la colaboración, siempre que responda a un propósito pedagógico.</p>
+<h2>Herramientas recomendadas</h2><p><a href="#herramientas">Canva, Kahoot!, Google Classroom y Zotero</a> son buenos puntos de partida. <a class="btn" href="#aula">Poner a prueba mis conocimientos</a></p></section>
+
+<section class="p" id="tecnologia"><h1>Tecnología educativa</h1>
+<div class="c"><h2>¿Qué es?</h2><p>Es el estudio y la práctica del diseño, uso y evaluación de procesos y recursos tecnológicos para mejorar el aprendizaje. No se reduce a los aparatos: integra pedagogía, contenidos y medios. Se aplica en Inicial (cuentos digitales), Primaria (juegos y simuladores), Secundaria (proyectos colaborativos) y Superior (aulas virtuales e investigación).</p></div>
+<h2>Evolución</h2><ol><li><b>Educación tradicional:</b> exposición oral, pizarra y libro.</li><li><b>Recursos audiovisuales:</b> radio, proyector y televisión.</li><li><b>Computadoras:</b> programas de ejercitación y ofimática.</li><li><b>Internet:</b> búsqueda de información y plataformas virtuales.</li><li><b>Dispositivos digitales:</b> aprendizaje móvil con tabletas y celulares.</li><li><b>Inteligencia artificial:</b> asistentes, contenidos generados y apoyo personalizado.</li></ol>
+<div class="grid"><div class="c"><h2>Las TIC</h2>Tecnologías que permiten crear, almacenar, procesar y comunicar información. Se caracterizan por la interactividad, la conectividad, la inmediatez y el uso multimedia. Ejemplo: un foro para comentar una lectura.</div><div class="c"><h2>Ventajas y límites</h2>Favorecen el acceso, la colaboración y la variedad de formatos. Sus límites son la brecha de conectividad, las distracciones, la información poco fiable y la necesidad de formación docente.</div></div>
+<h2>¿Por qué importa?</h2><ul><li><b>Acceso:</b> consultar bibliotecas digitales.</li><li><b>Autonomía:</b> repasar un tutorial al propio ritmo.</li><li><b>Creatividad:</b> producir un cómic o un pódcast.</li><li><b>Interacción:</b> construir un mural en equipo.</li><li><b>Diversidad didáctica:</b> combinar video, simulación y debate.</li><li><b>Innovación:</b> explorar un ecosistema con realidad aumentada.</li></ul></section>
+
+<section class="p" id="ia"><h1>Inteligencia artificial en la educación</h1>
+<div class="c"><h2>¿Qué es?</h2><p>Conjunto de sistemas capaces de realizar tareas asociadas a la inteligencia humana, como reconocer patrones, procesar lenguaje o recomendar decisiones. Muchos aprenden a partir de datos, detectan regularidades y producen una salida probable, que puede ser errónea. Ha pasado de sistemas basados en reglas al aprendizaje automático, el aprendizaje profundo y los modelos generativos. Se usa en salud, transporte, comercio, comunicación y educación.</p></div>
+<h2>Campos</h2><div class="grid"><div class="c"><h3>IA generativa</h3>Crea contenido nuevo. Ejemplo: redactar un cuento.</div><div class="c"><h3>Aprendizaje automático</h3>Aprende de datos. Ejemplo: filtrar correo no deseado.</div><div class="c"><h3>Lenguaje natural</h3>Procesa texto y voz. Ejemplo: traducir.</div><div class="c"><h3>Visión artificial</h3>Analiza imágenes. Ejemplo: identificar plantas.</div><div class="c"><h3>Recomendación</h3>Sugiere según intereses. Ejemplo: videos afines.</div></div>
+<h2>IA generativa</h2><p>A partir de una instrucción (<i>prompt</i>) genera textos, imágenes, presentaciones y materiales. Un buen pedido indica grado, área, propósito, contexto y formato; el docente revisa el resultado.</p>
+<h2>Herramientas de IA</h2><div class="grid" id="tia"></div>
+<h2>En Educación Primaria</h2><ul><li><b>Actividades:</b> problemas de sumas con precios de un mercado local.</li><li><b>Cuentos y lecturas:</b> una historia sobre el lago Titicaca con preguntas.</li><li><b>Materiales:</b> tarjetas de vocabulario.</li><li><b>Imágenes:</b> el ciclo del agua.</li><li><b>Sesiones:</b> un borrador con inicio, desarrollo y cierre, alineado al Currículo Nacional.</li><li><b>Adaptación:</b> la misma lectura en tres niveles de dificultad.</li><li><b>Planificación:</b> ideas de criterios e instrumentos de evaluación.</li></ul>
+<div class="grid"><div class="c"><h2>Oportunidades y riesgos</h2>Ahorra tiempo y ofrece apoyos variados. También puede inventar datos, reproducir sesgos, exponer información personal y generar dependencia. Requiere supervisión docente y respetar las condiciones de edad de cada servicio.</div><div class="c"><h2>Uso responsable</h2><ul><li>No ingresar datos de estudiantes.</li><li>Verificar en fuentes confiables.</li><li>Declarar cuándo se usó IA.</li><li>Comparar, preguntar y argumentar.</li></ul></div></div></section>
+
+<section class="p" id="herramientas"><h1>Programas y herramientas digitales</h1><p>Pulsa una tarjeta para ver su ficha. Los planes y funciones pueden variar; consúltalos en el sitio oficial.</p><input id="ft" type="search" placeholder="Buscar herramienta" aria-label="Buscar herramienta"> <select id="fc" aria-label="Categoría"></select><p id="nada" hidden>No hay coincidencias. Prueba con otra palabra o categoría.</p><div class="grid" id="tools"></div></section>
+
+<section class="p" id="recursos"><h1>Recursos educativos digitales</h1><select id="fr" aria-label="Categoría de recurso"></select><div class="grid" id="recs" style="margin-top:14px"></div>
+<h2>Videos</h2><div class="grid">
+<div class="c"><iframe loading="lazy" allowfullscreen title="Inteligencia artificial en la educación" src="https://www.youtube.com/embed/fDiK8awDOCU"></iframe><a href="https://www.youtube.com/watch?v=fDiK8awDOCU" target="_blank" rel="noopener">IA en la educación (Universidad de los Andes)</a></div>
+<div class="c"><iframe loading="lazy" allowfullscreen title="Qué es la inteligencia artificial" src="https://www.youtube.com/embed/iHzqWD5n8Ls"></iframe><a href="https://www.youtube.com/watch?v=iHzqWD5n8Ls" target="_blank" rel="noopener">¿Qué es la IA? (seleccionado por CATEDU)</a></div>
+<div class="c"><iframe loading="lazy" allowfullscreen title="Sesgos en la IA" src="https://embed.ted.com/talks/kriti_sharma_how_to_keep_human_bias_out_of_ai?language=es"></iframe><a href="https://www.ted.com/talks/kriti_sharma_how_to_keep_human_bias_out_of_ai?language=es" target="_blank" rel="noopener">Sesgos en la IA (TED, con subtítulos)</a></div></div></section>
+
+<section class="p" id="innovacion"><h1>Innovación pedagógica</h1><p>Innovar es introducir cambios intencionados y evaluables que mejoren el aprendizaje; la tecnología es un medio, no el fin.</p><div id="inn"></div></section>
+
+<section class="p" id="aula"><h1>Aula interactiva</h1><h2>Pon a prueba tus conocimientos</h2><div id="menu"></div><div class="c" id="quiz">Elige un desafío para comenzar.</div>
+<h2>Asocia cada herramienta con su función</h2><div class="c"><div id="asoc"></div><button class="btn" id="cal">Comprobar</button> <b id="ra" role="status"></b></div>
+<h2>Ruleta de innovación</h2><div class="c" style="text-align:center">▼<div id="rul"></div><button class="btn" id="gira">Girar la ruleta</button><p id="reto" role="status"></p></div></section>
+
+<section class="p" id="biblioteca"><h1>Biblioteca académica y autoría</h1><div class="grid" id="bib"></div><h2>Glosario tecnológico</h2><dl class="c" id="glo"></dl>
+<div class="c"><h2>Autoría del proyecto</h2><p><b>Nombre del proyecto:</b> EDUFUTURO<br><b>Autor:</b> José Luis Rojas Mamani<br><b>Carrera profesional:</b> Educación Primaria<br><b>Semestre académico:</b> III semestre<br><b>Universidad:</b> Universidad Nacional del Altiplano<br><b>Asignatura:</b> Programas y Recursos Tecnológicos en Educación<br><b>Correo:</b> rojasjoseluis297@gmail.com</p><p>«EDUFUTURO es un proyecto académico desarrollado con el propósito de explorar las posibilidades de la tecnología, la inteligencia artificial y los recursos digitales en el ámbito educativo, promoviendo su comprensión y aplicación en los procesos de enseñanza y aprendizaje».</p><a class="btn" href="mailto:rojasjoseluis297@gmail.com">Contactar por correo</a></div></section>
+</main>
+<footer><b>EDUFUTURO</b><br>La educación evoluciona, la tecnología transforma.<p id="pie"></p>Autor: José Luis Rojas Mamani · <a href="mailto:rojasjoseluis297@gmail.com">Contacto</a> · <a href="#inicio">Volver al inicio</a></footer>
+<dialog id="dlg"><div id="dc"></div><form method="dialog"><button class="btn">Cerrar</button></form></dialog>
+<script>
+const $=s=>document.querySelector(s),L=s=>s.trim().split('\n').map(x=>x.split('|'));
+const link=(u,t)=>`<a class="btn" href="${u}" target="_blank" rel="noopener">${t}</a>`;
+const logo=(u,n)=>`<img class="l" loading="lazy" alt="Logotipo de ${n}" src="https://www.google.com/s2/favicons?sz=64&domain_url=${u}">`;
+const P=L(`inicio|Inicio
+tecnologia|Tecnología educativa
+ia|Inteligencia artificial
+herramientas|Herramientas
+recursos|Recursos
+innovacion|Innovación
+aula|Aula interactiva
+biblioteca|Biblioteca y autoría`);
+$('#nav').innerHTML=$('#pie').innerHTML=P.map(p=>`<a href="#${p[0]}">${p[1]}</a>`).join('');
+$('#cats').innerHTML=P.slice(1).map(p=>`<a class="c" href="#${p[0]}"><h3>${p[1]}</h3></a>`).join('');
+// nombre|url|categoría|descripción y funciones|uso y ejemplo|ventaja|limitación
+const T=L(`ChatGPT|https://chatgpt.com|IA|Asistente conversacional: redacta, resume, explica y analiza archivos.|Crear cinco preguntas sobre una lectura de 4.º grado.|Versátil y conversacional.|Puede dar respuestas falsas.
+Google Gemini|https://gemini.google.com|IA|Asistente de Google para texto, imágenes y voz.|Proponer un experimento sobre estados del agua.|Se integra con servicios de Google.|Requiere verificación y cuenta para varias funciones.
+Microsoft Copilot|https://copilot.microsoft.com|IA|Asistente de Microsoft: conversa, busca y genera imágenes.|Esbozar una rúbrica de exposición oral.|Ofrece respuestas con enlaces.|Las funciones dependen del plan.
+Canva Magic Studio|https://www.canva.com/magic|IA|Funciones de IA de Canva para diseñar, escribir y editar imágenes.|Generar un afiche sobre reciclaje.|Fácil de usar.|Algunas funciones son de pago.
+Gemini Notebook (antes NotebookLM)|https://notebooklm.google.com|IA|Trabaja con tus fuentes: resume, responde con citas y crea resúmenes en audio. Útil para investigar.|Crear una guía de estudio a partir de tres lecturas.|Respuestas vinculadas a fuentes.|Depende de la calidad de las fuentes.
+Adobe Firefly|https://firefly.adobe.com|IA|Genera y edita imágenes y otros medios desde instrucciones.|Ilustrar un cuento andino.|Permite ajustar estilos.|Usa créditos; puede haber errores visuales.
+Gamma|https://gamma.app|IA|Genera borradores de presentaciones, documentos y páginas.|Preparar diapositivas sobre el sistema solar.|Ahorra tiempo de maquetación.|Exige revisar contenido; planes limitados.
+Perplexity|https://www.perplexity.ai|IA|Buscador conversacional que muestra las fuentes consultadas.|Localizar fuentes sobre contaminación del lago.|Facilita contrastar.|La cita no garantiza exactitud.
+Canva|https://www.canva.com|Diseño|Diseño con plantillas, edición y trabajo en equipo.|Infografía de alimentación saludable.|Muchas plantillas.|Recursos premium y conexión.
+Genially|https://genially.com|Diseño|Contenidos interactivos: imágenes, juegos y presentaciones.|Mapa interactivo de las regiones del Perú.|Gran interactividad.|Opciones restringidas en plan gratuito.
+Microsoft PowerPoint|https://www.microsoft.com/microsoft-365/powerpoint|Diseño|Presentaciones con texto, multimedia y animaciones.|Secuencia sobre la célula.|Muy difundido.|Puede volverse expositivo.
+Adobe Express|https://www.adobe.com/express|Diseño|Gráficos, videos cortos y páginas con plantillas.|Tríptico escolar.|Intuitivo.|Funciones premium.
+Kahoot!|https://kahoot.com|Evaluación|Cuestionarios en vivo y retos con puntuación.|Repaso de tablas de multiplicar.|Motivador.|La rapidez puede generar presión.
+Wordwall|https://wordwall.net|Evaluación|Juegos a partir de listas: ruleta, emparejar y más.|Emparejar sinónimos.|Creación rápida.|Límite de actividades gratuitas.
+Wayground (antes Quizizz)|https://wayground.com|Evaluación|Cuestionarios y lecciones con informes de resultados.|Evaluación formativa de lectura.|Ritmo individual.|Necesita dispositivos.
+Educaplay|https://es.educaplay.com|Evaluación|Crucigramas, sopas de letras y otras actividades.|Crucigrama de Personal Social.|Variedad de formatos.|Publicidad en el plan gratuito.
+Google Classroom|https://classroom.google.com|Colaboración|Organiza clases, tareas y comentarios.|Entregar un diario de lectura.|Centraliza el trabajo.|Requiere cuenta y conexión.
+Google Drive|https://drive.google.com|Colaboración|Almacena y comparte archivos.|Portafolio de evidencias.|Acceso desde varios equipos.|Espacio limitado; cuidar permisos.
+Padlet|https://padlet.com|Colaboración|Muros digitales para publicar y comentar.|Lluvia de ideas sobre el ambiente.|Participación visible.|Muros limitados gratis; requiere moderación.
+Microsoft Teams|https://www.microsoft.com/microsoft-teams|Colaboración|Chat, reuniones, archivos y equipos de clase.|Tutoría en línea.|Integra Microsoft 365.|Puede resultar complejo.
+CapCut|https://www.capcut.com|Audiovisual|Edición de video, subtítulos y efectos.|Reportaje sobre una danza local.|Edición ágil.|Funciones de pago; revisar privacidad.
+Clipchamp|https://clipchamp.com|Audiovisual|Editor de video con grabación y subtítulos.|Tutorial de un experimento.|Sencillo.|Opciones premium.
+OBS Studio|https://obsproject.com|Audiovisual|Programa libre para grabar pantalla y transmitir.|Grabar una clase demostrativa.|Gratuito y potente.|Configuración inicial exigente.
+Google Académico|https://scholar.google.com|Investigación|Busca literatura académica y muestra citas.|Buscar estudios de gamificación.|Amplia cobertura.|No todo es de acceso abierto ni de igual calidad.
+Zotero|https://www.zotero.org|Investigación|Gestiona fuentes, citas y bibliografías.|Organizar referencias APA.|Libre.|Hay que revisar los metadatos.
+Microsoft Word|https://www.microsoft.com/microsoft-365/word|Investigación|Procesador de textos con estilos y coautoría.|Redactar una unidad didáctica.|Formato completo.|Funciones completas con licencia.`);
+const card=(t,i)=>`<article class="c">${logo(t[1],t[0])}<h3>${t[0]}</h3><p>${t[3]}</p><button class="btn" data-t="${i}">Ver ficha</button></article>`;
+$('#tia').innerHTML=T.map((t,i)=>t[2]=='IA'?card(t,i):'').join('');
+const draw=()=>{const h=T.map((t,i)=>{const c=$('#fc').value,ok=(!c||t[2]==c||(c=='Investigación'&&t[0].includes('NotebookLM')))&&t.join(' ').toLowerCase().includes($('#ft').value.toLowerCase());return ok?card(t,i):''}).join('');$('#tools').innerHTML=h;$('#nada').hidden=!!h};
+const opts=a=>'<option value="">Todas las categorías</option>'+[...new Set(a)].map(c=>`<option>${c}</option>`).join('');
+$('#fc').innerHTML=opts(T.map(t=>t[2]));$('#ft').oninput=$('#fc').onchange=draw;draw();
+// icono|nombre|categoría|descripción|propósito|aplicación|url o texto descargable
+const R=L(`🎬|Videos y animaciones|Audiovisual|Explicaciones visuales.|Comprender procesos.|Pausar y preguntar.|https://es.khanacademy.org
+🎧|Tutoriales, pódcast y multimedia|Audiovisual|Producción con audio e imagen.|Comunicar ideas.|Grabar un pódcast de cuentos.|https://support.microsoft.com/es-es/clipchamp
+🧪|Simuladores PhET|Interactivo|Simulaciones de ciencias y matemática.|Experimentar.|Predecir, probar y explicar.|https://phet.colorado.edu/es/
+🎮|Juegos y cuestionarios|Interactivo|Actividades con retroalimentación.|Repasar.|Usar el aula interactiva.|https://es.educaplay.com
+📊|Infografías y actividades digitales|Interactivo|Información visual con enlaces.|Sintetizar.|Crear una infografía grupal.|https://genially.com
+📝|Ficha de lectura|Descargable|Ficha lista para completar.|Comprender textos.|Trabajo individual.|FICHA DE LECTURA\\nNombre:\\nTítulo:\\nPersonajes:\\nIdea principal:\\nTres hechos en orden:\\nMi opinión y por qué:
+📘|Guía y plantilla de sesión|Descargable|Esquema para planificar con TIC.|Organizar la enseñanza.|Preparar una sesión.|SESIÓN CON TIC\\nPropósito:\\nCompetencia:\\nCriterios:\\nRecurso digital y motivo:\\nInicio:\\nDesarrollo:\\nCierre:\\nPlan sin conexión:
+🗂️|Organizador y material KWL|Descargable|Organizador gráfico.|Activar saberes previos.|Antes y después de un tema.|QUÉ SÉ | QUÉ QUIERO SABER | QUÉ APRENDÍ
+📚|Comunicación|Áreas curriculares|Biblioteca mundial de cuentos.|Fomentar la lectura.|Lectura compartida.|https://www.storyweaver.org.in/es/
+➗|Matemática|Áreas curriculares|Applets de GeoGebra.|Visualizar relaciones.|Explorar fracciones y figuras.|https://www.geogebra.org
+🔬|Ciencia y Tecnología|Áreas curriculares|Recursos de NASA en español.|Indagar.|Observar el sistema solar.|https://ciencia.nasa.gov
+🌎|Personal Social|Áreas curriculares|Portal educativo del Minedu.|Desarrollar ciudadanía.|Proyecto sobre la comunidad.|https://www.perueduca.pe`).map(r=>r.length>7?[...r.slice(0,6),r.slice(6).join(' | ')]:r);
+const recs=()=>$('#recs').innerHTML=R.map(r=>!$('#fr').value||r[2]==$('#fr').value?`<article class="c"><div style="font-size:3rem" role="img" aria-label="${r[1]}">${r[0]}</div><h3>${r[1]}</h3><p>${r[3]} <br><b>Categoría:</b> ${r[2]}<br><b>Propósito:</b> ${r[4]}<br><b>Aplicación:</b> ${r[5]}</p>${r[6].startsWith('http')?link(r[6],'Acceder'):`<a class="btn alt" download="${r[1]}.txt" href="data:text/plain;charset=utf-8,${encodeURIComponent(r[6].replace(/\\n/g,'\n'))}">Descargar</a>`}</article>`:'').join('');
+$('#fr').innerHTML=opts(R.map(r=>r[2]));$('#fr').onchange=recs;recs();
+// tema|concepto|características|importancia y ventajas|ejemplo|herramientas|recomendación
+$('#inn').innerHTML=L(`Innovación en el siglo XXI|Cambio pedagógico con propósito y evaluación.|Activa, flexible e inclusiva.|Desarrolla pensamiento crítico, creatividad y colaboración.|Investigar un problema del barrio.|Padlet, Canva.|Partir de una necesidad real.
+Aprendizaje basado en proyectos|Aprender al crear una respuesta a un reto.|Pregunta guía y producto público.|Integra áreas y da sentido.|Campaña para cuidar el agua.|Drive, Canva.|Definir criterios y avances.
+Gamificación y juegos|Gamificar usa elementos de juego; aprender con juegos usa un juego completo.|Retos, reglas y retroalimentación.|Motiva la práctica.|Misiones de fracciones.|Kahoot!, Wordwall.|Priorizar el logro sobre el ranking.
+Aula invertida|La explicación inicial se revisa antes y la clase se dedica a aplicar.|Preparación previa y trabajo activo.|Libera tiempo para acompañar.|Video corto sobre la célula y modelado en clase.|Classroom, Clipchamp.|Ofrecer opción sin internet.
+Aprendizaje colaborativo|Construir conocimiento en equipo.|Meta común y roles.|Mejora diálogo y corresponsabilidad.|Mural de tradiciones.|Padlet, Teams.|Valorar aporte individual y grupal.
+Aprendizaje personalizado con IA|Ajustar apoyos según necesidades.|Rutas y materiales variados.|Atiende distintos ritmos.|Lecturas en tres niveles.|Gemini, Copilot.|No etiquetar ni compartir datos.
+Pensamiento computacional|Resolver problemas con descomposición, patrones, abstracción y algoritmos.|Ensayo y depuración.|Fortalece el razonamiento.|Escribir pasos para salir de un laberinto.|Scratch, tarjetas.|Iniciar sin pantallas.
+Robótica educativa|Aprender al construir y programar robots.|Sensores, motores y código.|Une ciencia y creatividad.|Semáforo escolar.|Kits y Scratch.|Trabajar con roles rotativos.
+Realidad aumentada y virtual|La aumentada añade elementos al entorno; la virtual sumerge en otro.|Modelos 3D interactivos.|Muestra lo difícil de observar.|Recorrer el cuerpo humano.|Visores, apps 3D.|Sesiones breves y seguras.
+Competencias digitales docentes|Capacidades para usar tecnología con criterio pedagógico y ético.|Creación, seguridad y evaluación.|Sustentan todas las estrategias.|Seleccionar y adaptar un recurso abierto.|PerúEduca.|Aprender en comunidad.`).map(x=>`<article class="c" style="margin-bottom:14px"><h2>${x[0]}</h2><p>${['Concepto','Características','Importancia y ventajas','Ejemplo en Primaria','Herramientas','Recomendación'].map((k,i)=>`<b>${k}:</b> ${x[i+1]}`).join('<br>')}</p></article>`).join('');
+$('#bib').innerHTML=L(`Tecnología educativa|UNESCO: tecnología en la educación|https://www.unesco.org/es/digital-education
+Inteligencia artificial|UNESCO: Guía para el uso de IA generativa en educación e investigación|https://unesdoc.unesco.org/ark:/48223/pf0000389227
+Innovación pedagógica|UNICEF: educación|https://www.unicef.org/es/educacion
+Competencias digitales|UNESCO: Marco de competencias para docentes en materia de IA|https://www.unesco.org/es/digital-education/ai-future-learning
+Transformación educativa|Minedu del Perú: Currículo Nacional|https://www.minedu.gob.pe/curriculo/
+Artículos científicos|Redalyc: revistas de acceso abierto|https://www.redalyc.org
+Investigaciones|Repositorio RENATI (Sunedu)|https://renati.sunedu.gob.pe
+Formación|Google for Education y Microsoft Education|https://edu.google.com`).map(b=>`<div class="c"><h3>${b[0]}</h3><p>${b[1]}</p>${link(b[2],'Consultar fuente')}</div>`).join('');
+$('#glo').innerHTML=L(`Inteligencia artificial|Sistemas que realizan tareas asociadas a la inteligencia humana.
+TIC|Tecnologías de la información y la comunicación.
+TAC|Tecnologías para el aprendizaje y el conocimiento.
+TEP|Tecnologías para el empoderamiento y la participación.
+Software educativo|Programa diseñado o usado para enseñar y aprender.
+Hardware|Componentes físicos de un equipo.
+Entorno virtual de aprendizaje|Plataforma que reúne materiales, actividades y comunicación.
+Gamificación|Uso de elementos de juego en contextos no lúdicos.
+Realidad aumentada|Superposición de elementos digitales en el entorno real.
+Robótica educativa|Aprendizaje mediante diseño y programación de robots.
+Alfabetización digital|Capacidad de usar, evaluar y crear información digital con responsabilidad.
+Inteligencia artificial generativa|IA que produce contenido nuevo a partir de patrones.`).map(g=>`<dt><b>${g[0]}</b></dt><dd>${g[1]}</dd>`).join('');
+// La primera opción de cada pregunta es la correcta; se mezclan al mostrar
+const Q={'Conocimientos':L(`¿Qué significa TIC?|Tecnologías de la información y la comunicación|Técnicas de instrucción en clase|Talleres de informática curricular
+¿Cuál es hardware?|Teclado|Navegador|Procesador de textos
+En el aula invertida, la clase se usa para…|Aplicar y resolver|Solo dictar|Evitar el diálogo`),
+'Trivia de IA':L(`¿Qué es un prompt?|Una instrucción dada a la IA|Un virus informático|Un tipo de pantalla
+¿Qué debes hacer con una respuesta de IA?|Verificarla|Copiarla sin leer|Darla por cierta
+¿Qué campo analiza imágenes?|Visión artificial|Hoja de cálculo|Ofimática`),
+'Identifica la herramienta':L(`Gestiona referencias bibliográficas|Zotero|OBS Studio|Padlet
+Graba la pantalla y transmite|OBS Studio|Zotero|Wordwall
+Publica ideas en un muro|Padlet|Word|Perplexity`),
+'Verdadero o falso':L(`La IA nunca se equivoca.|Falso|Verdadero
+La tecnología necesita un propósito pedagógico.|Verdadero|Falso
+Es seguro publicar datos de estudiantes.|Falso|Verdadero`),
+'Cultura digital':L(`¿Qué contraseña es más segura?|Una frase larga y única|123456|Tu nombre
+Un mensaje pide tu clave con urgencia. ¿Qué haces?|No responder y verificar|Enviar la clave|Reenviarlo a todos
+Antes de compartir una noticia debes…|Contrastar la fuente|Mirar solo el título|Compartir rápido`),
+'Reconoce el logotipo':[0,8,12,18].map(i=>[logo(T[i][1],'una aplicación').replace('class="l"','class="l" style="width:64px;height:64px"'),T[i][0],T[(i+3)%26][0],T[(i+9)%26][0]])};
+let s,n,pts;
+$('#menu').innerHTML=Object.keys(Q).map(k=>`<button class="btn" data-q="${k}">${k}</button>`).join('');
+function ask(){const x=Q[s][n],N=Q[s].length;if(!x){$('#quiz').innerHTML=`<h3>Resultado: ${pts} de ${N}</h3><progress max="${N}" value="${pts}"></progress><p>${pts==N?'¡Excelente dominio!':'¡Buen avance! Revisa los temas e inténtalo otra vez.'}</p><button class="btn" data-q="${s}">Reintentar</button>`;return}
+$('#quiz').innerHTML=`<progress max="${N}" value="${n}" aria-label="Progreso"></progress><p>Pregunta ${n+1} de ${N} · Puntos: ${pts}</p><h3>${x[0]}</h3>`+x.slice(1).sort(()=>Math.random()-.5).map(o=>`<button class="op">${o}</button>`).join('')+'<p id="fb" role="status"></p>'}
+$('#quiz').onclick=e=>{const b=e.target.closest('.op');if(!b||b.disabled)return;const c=Q[s][n][1],ok=b.textContent==c;pts+=ok;document.querySelectorAll('.op').forEach(o=>{o.disabled=true;if(o.textContent==c)o.classList.add('ok')});if(!ok)b.classList.add('no');$('#fb').innerHTML=(ok?'¡Correcto! Sigue así. ':`Casi. La respuesta es: <b>${c}</b>. `)+'<button class="btn" id="sig">Continuar</button>';$('#sig').onclick=()=>{n++;ask()}};
+const A=[['Zotero','Gestionar citas'],['Clipchamp','Editar videos'],['Classroom','Asignar tareas'],['Kahoot!','Crear cuestionarios en vivo']];
+$('#asoc').innerHTML=A.map(a=>`<p><label>${a[0]}: <select><option value="">Elige una función</option>${[...A].sort((x,y)=>x[1].localeCompare(y[1])).map(y=>`<option>${y[1]}</option>`).join('')}</select></label></p>`).join('');
+$('#cal').onclick=()=>{let k=0;document.querySelectorAll('#asoc select').forEach((e,i)=>{const ok=e.value==A[i][1];k+=ok;e.className=ok?'ok':'no'});$('#ra').textContent=`${k} de 4 correctas`};
+let g=0;$('#gira').onclick=()=>{g+=1440+Math.random()*360;$('#rul').style.transform=`rotate(${g}deg)`;const r=['Gamificación: inventa una misión para repasar.','Proyectos: plantea una pregunta sobre tu comunidad.','Aula invertida: planifica un video de tres minutos.','Colaboración: define cuatro roles de equipo.','Robótica: describe los pasos que seguiría un robot.','IA responsable: verifica una respuesta en dos fuentes.'];$('#reto').textContent='Girando…';setTimeout(()=>$('#reto').textContent=r[Math.floor(((360-g%360)%360)/60)],2500)};
+document.addEventListener('click',e=>{const q=e.target.closest('[data-q]'),t=e.target.closest('[data-t]');if(q){s=q.dataset.q;n=pts=0;ask()}
+if(t){const x=T[t.dataset.t];$('#dc').innerHTML=`${logo(x[1],x[0])}<h2>${x[0]}</h2>${['Características y funciones','Utilidad y ejemplo','Ventaja','Limitación'].map((k,i)=>`<p><b>${k}:</b> ${x[i+3]}</p>`).join('')}${link(x[1],'Ir al sitio oficial')}`;$('#dlg').showModal()}});
+function go(){const p=P.find(p=>'#'+p[0]==location.hash)||P[0];document.querySelectorAll('section.p').forEach(e=>e.classList.toggle('on',e.id==p[0]));document.querySelectorAll('nav a').forEach(a=>a.getAttribute('href')=='#'+p[0]?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));document.title=p[1]+' | EDUFUTURO';$('#res').hidden=true;$('#q').value='';scrollTo(0,0)}
+onhashchange=go;go();
+const norm=v=>v.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
+$('#q').oninput=e=>{const v=norm(e.target.value.trim()),r=$('#res');r.hidden=v.length<2;if(r.hidden)return;const hits=[];document.querySelectorAll('section.p h1,section.p h2,section.p h3,section.p p,section.p li,section.p dd').forEach(el=>{if(hits.length<12&&norm(el.textContent).includes(v))hits.push(el)});r.innerHTML=hits.length?'<b>Resultados</b>':'Sin resultados. Prueba con otra palabra.';hits.forEach(el=>{const b=document.createElement('button'),id=el.closest('section').id;b.className='op';b.textContent=P.find(p=>p[0]==id)[1]+': '+el.textContent.slice(0,90);b.onclick=()=>{location.hash=id;setTimeout(()=>{go();el.scrollIntoView({block:'center'})},50)};r.append(b)});scrollTo(0,0)};
+</script></body></html>
